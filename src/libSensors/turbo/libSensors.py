@@ -3,7 +3,7 @@
 # * v2025.09.15.2
 # * With Turbo.native support
 # * build mpy: mpy-cross -march=armv6m libSensors.py (RPI2040)
-# * build mpy: mpy-cross -march=armv7emsp libSensors.py (RPI2355)
+# * build mpy: mpy-cross -march=armv7m libSensors.py (RPI2355)
 # * By: Nicola Ferralis <feranick@hotmail.com>
 # **********************************************
 

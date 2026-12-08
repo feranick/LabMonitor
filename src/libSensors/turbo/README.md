@@ -9,4 +9,4 @@ RP2040:
 `mpy-cross -march=armv6m libSensors.py`
 
 RP2355:
-`mpy-cross -march=armv7esm libSensors.py`
+`mpy-cross -march=armv7m libSensors.py`
